@@ -1,0 +1,15 @@
+C:\estruturaDeDados\hashmap\bin\Debug\net9.0\hashmap.exe
+C:\estruturaDeDados\hashmap\bin\Debug\net9.0\hashmap.deps.json
+C:\estruturaDeDados\hashmap\bin\Debug\net9.0\hashmap.runtimeconfig.json
+C:\estruturaDeDados\hashmap\bin\Debug\net9.0\hashmap.dll
+C:\estruturaDeDados\hashmap\bin\Debug\net9.0\hashmap.pdb
+C:\estruturaDeDados\hashmap\obj\Debug\net9.0\hashmap.GeneratedMSBuildEditorConfig.editorconfig
+C:\estruturaDeDados\hashmap\obj\Debug\net9.0\hashmap.AssemblyInfoInputs.cache
+C:\estruturaDeDados\hashmap\obj\Debug\net9.0\hashmap.AssemblyInfo.cs
+C:\estruturaDeDados\hashmap\obj\Debug\net9.0\hashmap.csproj.CoreCompileInputs.cache
+C:\estruturaDeDados\hashmap\obj\Debug\net9.0\hashmap.sourcelink.json
+C:\estruturaDeDados\hashmap\obj\Debug\net9.0\hashmap.dll
+C:\estruturaDeDados\hashmap\obj\Debug\net9.0\refint\hashmap.dll
+C:\estruturaDeDados\hashmap\obj\Debug\net9.0\hashmap.pdb
+C:\estruturaDeDados\hashmap\obj\Debug\net9.0\hashmap.genruntimeconfig.cache
+C:\estruturaDeDados\hashmap\obj\Debug\net9.0\ref\hashmap.dll
