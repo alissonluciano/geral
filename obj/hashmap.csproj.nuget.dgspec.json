@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\estruturaDeDados\\hashmap\\hashmap.csproj": {}
+    "C:\\Users\\Alisson Luciano\\Documents\\Dictionary\\hashmap\\hashmap.csproj": {}
   },
   "projects": {
-    "C:\\estruturaDeDados\\hashmap\\hashmap.csproj": {
+    "C:\\Users\\Alisson Luciano\\Documents\\Dictionary\\hashmap\\hashmap.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\estruturaDeDados\\hashmap\\hashmap.csproj",
+        "projectUniqueName": "C:\\Users\\Alisson Luciano\\Documents\\Dictionary\\hashmap\\hashmap.csproj",
         "projectName": "hashmap",
-        "projectPath": "C:\\estruturaDeDados\\hashmap\\hashmap.csproj",
+        "projectPath": "C:\\Users\\Alisson Luciano\\Documents\\Dictionary\\hashmap\\hashmap.csproj",
         "packagesPath": "C:\\Users\\Alisson Luciano\\.nuget\\packages\\",
-        "outputPath": "C:\\estruturaDeDados\\hashmap\\obj\\",
+        "outputPath": "C:\\Users\\Alisson Luciano\\Documents\\Dictionary\\hashmap\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Alisson Luciano\\AppData\\Roaming\\NuGet\\NuGet.Config"

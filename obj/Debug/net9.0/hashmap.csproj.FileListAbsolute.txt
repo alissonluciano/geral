@@ -13,3 +13,18 @@ C:\estruturaDeDados\hashmap\obj\Debug\net9.0\refint\hashmap.dll
 C:\estruturaDeDados\hashmap\obj\Debug\net9.0\hashmap.pdb
 C:\estruturaDeDados\hashmap\obj\Debug\net9.0\hashmap.genruntimeconfig.cache
 C:\estruturaDeDados\hashmap\obj\Debug\net9.0\ref\hashmap.dll
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\bin\Debug\net9.0\hashmap.exe
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\bin\Debug\net9.0\hashmap.deps.json
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\bin\Debug\net9.0\hashmap.runtimeconfig.json
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\bin\Debug\net9.0\hashmap.dll
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\bin\Debug\net9.0\hashmap.pdb
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\obj\Debug\net9.0\hashmap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\obj\Debug\net9.0\hashmap.AssemblyInfoInputs.cache
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\obj\Debug\net9.0\hashmap.AssemblyInfo.cs
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\obj\Debug\net9.0\hashmap.csproj.CoreCompileInputs.cache
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\obj\Debug\net9.0\hashmap.sourcelink.json
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\obj\Debug\net9.0\hashmap.dll
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\obj\Debug\net9.0\refint\hashmap.dll
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\obj\Debug\net9.0\hashmap.pdb
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\obj\Debug\net9.0\hashmap.genruntimeconfig.cache
+C:\Users\Alisson Luciano\Documents\Dictionary\hashmap\obj\Debug\net9.0\ref\hashmap.dll
